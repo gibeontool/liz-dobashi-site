@@ -1,5 +1,5 @@
-/* Liz Dobashi — site styles
-   Palette sampled from Liz's illustrated portrait (Mediterranean sea, sky, cobalt-and-white dress, ink linework).
+/* Elizabeth Dobashi — site styles
+   Palette sampled from her illustrated portrait (Mediterranean sea, sky, cobalt-and-white dress, ink linework).
    Plain CSS, no build step, so the site is easy to hand off. */
 
 @font-face {
@@ -218,9 +218,9 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 }
 
 /* Logo in header */
-.brand { display: flex; align-items: center; gap: 0.7rem; }
-.brand img { width: 34px; height: auto; flex: none; }
-.brand-text span { display: block; }
+.brand { display: block; line-height: 0; }
+.brand .stamp { width: 210px; height: auto; display: block; font-family: "Figtree", system-ui, sans-serif; }
+@media (min-width: 52rem) { .brand .stamp { width: 240px; } }
 
 /* Page-head illustration (Raf's drawings replace these sketches) */
 .fig { margin: 1.25rem 0 0; max-width: 26rem; }
@@ -229,4 +229,10 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 @media (min-width: 52rem) {
   .page-head .wrap { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: center; }
   .fig { margin: 0; justify-self: end; }
+}
+
+@media (max-width: 30rem) {
+  .brand .stamp { width: 190px; }
+  .nav ul { gap: 0.1rem 0.8rem; }
+  .nav a { font-size: 0.95rem; }
 }
