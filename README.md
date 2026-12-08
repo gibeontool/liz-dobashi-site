@@ -1,6 +1,6 @@
-# Liz Dobashi: notary and officiant website
+# Elizabeth Dobashi: notary and officiant website
 
-Static site for Liz Dobashi, mobile notary and wedding officiant in Pierce County, WA. Built by RG Works.
+Static site for Elizabeth Dobashi, mobile notary and wedding officiant in Pierce County, WA. Built by RG Works.
 
 - Plain HTML + CSS, no build step, no JavaScript. Edit the `.html` files directly.
 - Hosting: Cloudflare Pages in Liz's own Cloudflare account. Build command: none. Output directory: `/` (leave Root directory empty).
