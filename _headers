@@ -1,0 +1,5 @@
+# PREVIEW: keep the site out of search until Liz approves launch. Delete this block at launch.
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

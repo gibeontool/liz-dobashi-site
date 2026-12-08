@@ -1,0 +1,218 @@
+/* Liz Dobashi — site styles
+   Palette sampled from Liz's illustrated portrait (Mediterranean sea, sky, cobalt-and-white dress, ink linework).
+   Plain CSS, no build step, so the site is easy to hand off. */
+
+@font-face {
+  font-family: "Figtree";
+  src: url("fonts/figtree.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+:root {
+  --ink: #26243a;          /* linework, body text */
+  --ink-soft: #4a4760;
+  --cobalt: #1f3f9a;       /* dress pattern; links, buttons */
+  --cobalt-dark: #172f75;
+  --sky: #4395e9;
+  --sky-light: #8fcaf4;
+  --sea: #70cdf6;
+  --foam: #e4f6fb;
+  --paper: #fbf8f2;        /* warm white */
+  --white: #ffffff;
+  --sun: #f2c46d;          /* umbrella awning, used sparingly */
+
+  --radius: 14px;
+  --line: 2px solid var(--ink);
+  --wrap: 68rem;
+  --measure: 38rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--paper);
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--cobalt); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; border-radius: 4px; }
+
+.skip {
+  position: absolute; left: 1rem; top: -4rem;
+  background: var(--ink); color: var(--white); padding: 0.6rem 1rem; border-radius: 8px; z-index: 10;
+}
+.skip:focus { top: 1rem; }
+
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 1.25rem; }
+
+h1, h2, h3 { line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 0.6em; }
+h1 { font-size: clamp(2rem, 6vw, 3.1rem); font-weight: 800; }
+h2 { font-size: clamp(1.5rem, 4vw, 2rem); font-weight: 750; }
+h3 { font-size: 1.2rem; font-weight: 700; }
+p { margin: 0 0 1em; max-width: var(--measure); }
+
+/* ---------- Header ---------- */
+.site-header { background: var(--white); border-bottom: var(--line); }
+.site-header .wrap {
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem;
+  align-items: center; justify-content: space-between;
+  padding-top: 0.85rem; padding-bottom: 0.85rem;
+}
+.brand { text-decoration: none; color: var(--ink); line-height: 1.2; }
+.brand strong { display: block; font-size: 1.3rem; font-weight: 800; }
+.brand span { font-size: 0.9rem; color: var(--ink-soft); }
+
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.25rem 1.1rem; }
+.nav a { color: var(--ink); text-decoration: none; font-weight: 600; padding: 0.35rem 0; display: inline-block; border-bottom: 2px solid transparent; }
+.nav a:hover { border-bottom-color: var(--sky); }
+.nav a[aria-current="page"] { border-bottom-color: var(--cobalt); color: var(--cobalt); }
+
+/* ---------- Tile band (motif drawn from her dress) ---------- */
+.tiles {
+  height: 26px;
+  background-color: var(--white);
+  background-image: url("img/tile.svg");
+  background-size: 26px 26px;
+  border-bottom: var(--line);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(180deg, var(--sky) 0%, var(--sky-light) 62%, var(--sea) 62%, var(--foam) 100%);
+  border-bottom: var(--line);
+  overflow: hidden;
+}
+.hero .wrap {
+  display: grid; gap: 2rem; align-items: end;
+  padding-top: 2.5rem; padding-bottom: 0;
+}
+.hero-text {
+  background: var(--white); border: var(--line); border-radius: var(--radius);
+  padding: 1.5rem 1.5rem 1.25rem; box-shadow: 6px 6px 0 var(--cobalt);
+  margin-bottom: 2.5rem;
+}
+.hero-text p { color: var(--ink-soft); }
+
+.arch {
+  justify-self: center;
+  width: min(300px, 78vw);
+  aspect-ratio: 4 / 5;
+  border: var(--line); border-bottom: 0;
+  border-radius: 999px 999px 0 0;
+  overflow: hidden;
+  background: var(--sky-light);
+}
+.arch img { width: 100%; height: 100%; object-fit: cover; object-position: 45% 30%; }
+
+@media (min-width: 52rem) {
+  .hero .wrap { grid-template-columns: 1.25fr 1fr; padding-top: 3.5rem; }
+  .hero-text { padding: 2rem 2.25rem 1.5rem; margin-bottom: 3.5rem; }
+}
+
+/* ---------- Page heading (inner pages) ---------- */
+.page-head { background: var(--foam); border-bottom: var(--line); }
+.page-head .wrap { padding-top: 2.25rem; padding-bottom: 1.75rem; }
+.page-head p { color: var(--ink-soft); font-size: 1.125rem; }
+
+/* ---------- Buttons ---------- */
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+.btn {
+  display: inline-block; text-decoration: none; font-weight: 700;
+  padding: 0.75rem 1.2rem; border-radius: 10px; border: var(--line);
+  background: var(--cobalt); color: var(--white);
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+.btn:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--ink); }
+.btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.btn.alt { background: var(--white); color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  .btn { transition: none; }
+}
+
+/* ---------- Sections ---------- */
+.section { padding: 3rem 0; }
+.section + .section { padding-top: 0; }
+
+.cards { display: grid; gap: 1.5rem; }
+@media (min-width: 46rem) { .cards.two { grid-template-columns: 1fr 1fr; } }
+
+.card {
+  background: var(--white); border: var(--line); border-radius: var(--radius);
+  padding: 1.5rem; box-shadow: 5px 5px 0 var(--sky);
+}
+.card.cobalt { box-shadow: 5px 5px 0 var(--cobalt); }
+.card h2, .card h3 { margin-bottom: 0.4em; }
+.card .from { font-size: 1.05rem; color: var(--ink-soft); }
+.card .from b { color: var(--ink); font-size: 1.4rem; }
+
+/* ---------- Price list ---------- */
+.prices { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1rem; }
+.prices th, .prices td { text-align: left; padding: 0.8rem 0.5rem; border-bottom: 1px solid #d9d3c8; vertical-align: top; }
+.prices th { font-weight: 600; }
+.prices td.amt { text-align: right; font-weight: 800; white-space: nowrap; font-size: 1.15rem; }
+.prices .note { display: block; font-weight: 400; color: var(--ink-soft); font-size: 0.95rem; margin-top: 0.2rem; }
+.prices tr:last-child th, .prices tr:last-child td { border-bottom: 0; }
+
+.example {
+  background: var(--foam); border-left: 4px solid var(--sky);
+  padding: 0.9rem 1rem; border-radius: 0 10px 10px 0; margin: 1rem 0 0;
+}
+.example p { margin: 0.2rem 0; }
+
+/* Plain list with a small tile dot, not checkmarks */
+.dots { list-style: none; padding: 0; margin: 0 0 1rem; max-width: var(--measure); }
+.dots li { position: relative; padding-left: 1.4rem; margin: 0.45rem 0; }
+.dots li::before {
+  content: ""; position: absolute; left: 0.15rem; top: 0.62em;
+  width: 0.5rem; height: 0.5rem; background: var(--cobalt); transform: rotate(45deg);
+}
+
+/* ---------- Legal notice ---------- */
+.notice {
+  border: var(--line); border-radius: var(--radius); background: var(--white);
+  padding: 1.1rem 1.25rem; margin-top: 1.5rem;
+}
+.notice h2 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+.notice p { margin: 0; font-size: 0.98rem; }
+
+/* ---------- Contact band ---------- */
+.contact-band { background: var(--cobalt); color: var(--white); border-top: var(--line); }
+.contact-band .wrap { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+.contact-band a:not(.btn) { color: var(--white); }
+.contact-band p { color: #dfe7fb; }
+.contact-band .btn { background: var(--white); color: var(--cobalt); box-shadow: 3px 3px 0 var(--ink); }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--ink); color: #d8d6e4; font-size: 0.92rem; }
+.site-footer .wrap { padding-top: 1.75rem; padding-bottom: 2rem; }
+.site-footer p { max-width: 52rem; }
+.site-footer a { color: var(--white); }
+.site-footer .small { color: #aeabc0; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Numbered steps */
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0 0 1rem; max-width: var(--measure); }
+.steps li { counter-increment: step; position: relative; padding-left: 2.6rem; margin: 0 0 1rem; }
+.steps li::before {
+  content: counter(step); position: absolute; left: 0; top: 0;
+  width: 1.85rem; height: 1.85rem; border: var(--line); border-radius: 50%;
+  display: grid; place-items: center; font-weight: 800; font-size: 0.95rem;
+  background: var(--foam); color: var(--cobalt);
+}
