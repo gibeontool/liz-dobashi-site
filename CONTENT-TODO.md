@@ -3,7 +3,7 @@
 | # | Item | Where | Status |
 | --- | --- | --- | --- |
 | 1 | Final price list (Liz). After-hours 50% applied to **travel only** ($93) to stay within WA's $15-per-act cap. | notary.html, index.html | Waiting on Liz |
-| 2 | Email address: placeholder `hello@lizdobashi.com`. Replace everywhere once the domain is bought. | all pages | Waiting on domain |
+| 2 | Domain: **elizabethdobashi.com** (Liz picked 2026-12-07; availability not yet confirmed). Email set to `hello@elizabethdobashi.com` (Cloudflare Email Routing to her Gmail). If the name is taken, find-and-replace. | all pages | Waiting on purchase |
 | 3 | Portrait: `assets/img/liz-portrait-draft.webp` is cropped from the couples illustration. Replace with the solo illustration (same filename, 4:5). | index.html, about.html | Waiting on art |
 | 4 | Ordination: Liz is ordained (Raf confirmed 2026-12-07). Page says "ordained"; never claim a state license (WA doesn't license officiants). Optional: note who ordained her. | officiant.html | Done |
 | 5 | Officiant: does $200 include a rehearsal or a planning meeting? Travel outside Pierce County wording. | officiant.html | Ask Liz |
