@@ -13,3 +13,5 @@
 | 9 | Contact form: email link for now. Optional free form later (Cloudflare, no third-party service). | contact.html | Later |
 | 10 | Remove preview noindex at launch: `_headers`, `robots.txt`, `<meta name="robots">`; add sitemap.xml. | all | At launch |
 | 11 | Phone number and home address stay off the site unless Liz asks. | all | Rule |
+| 12 | Name on her notary commission: confirm it's "Elizabeth Lewis" (stamp and signature must match the commission, WAC 308-30-250). Site says so on Notary + Officiant pages. | notary.html, officiant.html | Ask Liz |
+| 13 | Optional, Liz: ask WA DOR whether using "Liz Dobashi" publicly needs a trade name registration. She files as a sole proprietor under Lewis. Not legal advice. | n/a | Liz, optional |
