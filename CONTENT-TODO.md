@@ -16,4 +16,4 @@
 | 11 | Phone number and home address stay off the site unless Liz asks. | all | Rule |
 | 12 | Name on her notary commission: confirm it's "Elizabeth Lewis" (stamp and signature must match the commission, WAC 308-30-250). Site says so on Notary + Officiant pages. | notary.html, officiant.html | Ask Liz |
 | 13 | Optional, Liz: ask WA DOR whether using "Liz Dobashi" publicly needs a trade name registration. She files as a sole proprietor under Lewis. Not legal advice. | n/a | Liz, optional |
-| 14 | Résumé (/resume + PDF): Liz approves wording, and is OK with employer names (incl. current employer) being public. Site version has no phone or street address. Private Word/PDF with phone: ops folder only. | resume/ | Ask Liz |
+| 14 | Résumé (/resume + PDF): Liz approves wording. Employer names HIDDEN on the site version (Raf, 2026-12-07, privacy): shows industry + city and "available on request". Site version has no phone or street address. Private Word/PDF with phone: ops folder only. | resume/ | Ask Liz |
