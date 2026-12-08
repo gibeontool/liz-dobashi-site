@@ -225,6 +225,7 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 /* Page-head illustration (Raf's drawings replace these sketches) */
 .fig { margin: 1.25rem 0 0; max-width: 26rem; }
 .fig img { border-radius: var(--radius); }
+.fig img[src$=".webp"] { border-radius: 0; }
 @media (min-width: 52rem) {
   .page-head .wrap { display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; align-items: center; }
   .fig { margin: 0; justify-self: end; }
